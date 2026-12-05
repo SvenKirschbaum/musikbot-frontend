@@ -9,7 +9,7 @@
     "@dnd-kit/sortable": "10.0.0",
     "@dnd-kit/utilities": "3.2.2",
     "animejs": "4.5.0",
-    "autoprefixer": "10.7.0",
+    "autoprefixer": "10.7.1",
     "bootstrap": "5.3.9",
     "downshift": "^9.0.0",
     "md5": "2.3.0",
@@ -46,7 +46,7 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-basic-ssl": "2.3.0",
     "@vitejs/plugin-react": "6.3.0",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vite-plugin-svgr": "5.2.0"
   }
 }
