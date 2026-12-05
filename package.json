@@ -8,7 +8,7 @@
     "@dnd-kit/modifiers": "9.0.0",
     "@dnd-kit/sortable": "10.0.0",
     "@dnd-kit/utilities": "3.2.2",
-    "animejs": "4.5.0",
+    "animejs": "5.0.0",
     "autoprefixer": "10.7.1",
     "bootstrap": "5.3.9",
     "downshift": "^9.0.0",
